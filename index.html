@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxDev - Цифровые решения для бизнеса</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-wrapper">
+                <!-- Navigation -->
+                <nav class="nav">
+                    <a href="#home" class="nav-link">Главная</a>
+                    <a href="#services" class="nav-link">Услуги</a>
+                    <a href="#cases" class="nav-link">Кейсы</a>
+                    <a href="#stages" class="nav-link">Этапы работы</a>
+                    <a href="#pricing" class="nav-link">Цены</a>
+                    <a href="#contacts" class="nav-link">Контакты</a>
+                </nav>
+
+                <!-- Logo -->
+                <div class="logo">
+                    <div class="logo-icon">
+                        <svg viewBox="0 0 64 64" class="logo-svg-icon">
+                            <defs>
+                                <linearGradient id="headerLogoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:currentColor;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:currentColor;stop-opacity:0.5" />
+                                </linearGradient>
+                            </defs>
+                            
+                            <!-- Основной контейнер -->
+                            <g stroke="url(#headerLogoGrad)" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <!-- Верхняя часть - абстрактная башня/стрелка вверх -->
+                                <path d="M 32 8 L 40 16 L 36 16 L 36 24 L 28 24 L 28 16 L 24 16 Z"/>
+                                
+                                <!-- Средняя часть - ромб сетки -->
+                                <path d="M 20 30 L 32 22 L 44 30 L 32 38 Z"/>
+                                
+                                <!-- Нижняя часть - волны данных -->
+                                <path d="M 18 45 Q 26 42 34 45 T 50 45"/>
+                                <path d="M 16 52 Q 24 49 32 52 T 48 52"/>
+                            </g>
+                            
+                            <!-- Декоративные элементы -->
+                            <g fill="currentColor" opacity="0.4">
+                                <circle cx="12" cy="14" r="2"/>
+                                <circle cx="52" cy="18" r="2"/>
+                                <circle cx="18" cy="58" r="1.5"/>
+                                <circle cx="46" cy="56" r="1.5"/>
+                            </g>
+                        </svg>
+                    </div>
+                    <a href="#home" class="logo-text header-logo" aria-label="Вернуться в начало">LuxDev</a>
+                </div>
+
+                <!-- Header Icons -->
+                <div class="header-icons">
+                    <button class="icon-btn" title="Задать вопрос" onclick="scrollToContact()">
+                        <i class="fas fa-comments"></i>
+                    </button>
+                    <button class="icon-btn theme-toggle" title="Смена темы">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="menu-toggle" aria-label="Меню">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <nav class="mobile-menu">
+        <button class="mobile-menu-close" onclick="closeMobileMenu()" aria-label="Закрыть меню">
+            <i class="fas fa-times"></i>
+        </button>
+        <a href="#home"><i class="fas fa-home"></i> Главная</a>
+        <a href="#services"><i class="fas fa-cogs"></i> Услуги</a>
+        <a href="#cases"><i class="fas fa-folder"></i> Кейсы</a>
+        <a href="#stages"><i class="fas fa-list-ol"></i> Этапы работы</a>
+        <a href="#pricing"><i class="fas fa-tag"></i> Цены</a>
+        <a href="#contacts"><i class="fas fa-envelope"></i> Контакты</a>
+    </nav>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTopBtn" class="scroll-to-top" title="Вернуться в начало">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-logo">
+                    <svg viewBox="0 0 100 100" class="logo-svg">
+                        <defs>
+                            <linearGradient id="heroLogoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:currentColor;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:currentColor;stop-opacity:0.5" />
+                            </linearGradient>
+                        </defs>
+                        
+                        <!-- Основной контейнер -->
+                        <g stroke="url(#heroLogoGrad)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <!-- Верхняя часть - абстрактная башня/стрелка вверх -->
+                            <path d="M 50 12 L 63 25 L 57 25 L 57 38 L 43 38 L 43 25 L 37 25 Z"/>
+                            
+                            <!-- Средняя часть - ромб сетки -->
+                            <path d="M 32 48 L 50 35 L 68 48 L 50 61 Z"/>
+                            
+                            <!-- Нижняя часть - волны данных -->
+                            <path d="M 28 72 Q 40 67 52 72 T 72 72"/>
+                            <path d="M 24 84 Q 36 79 50 84 T 76 84"/>
+                        </g>
+                        
+                        <!-- Декоративные элементы -->
+                        <g fill="currentColor" opacity="0.4">
+                            <circle cx="16" cy="20" r="3"/>
+                            <circle cx="84" cy="28" r="3"/>
+                            <circle cx="28" cy="92" r="2.5"/>
+                            <circle cx="72" cy="90" r="2.5"/>
+                        </g>
+                    </svg>
+                </div>
+                <h1 class="hero-title">Создаём цифровые решения, которые работают</h1>
+                <p class="hero-description">Комплексный подход к развитию вашего бизнеса. От стратегии до реализации — мы берем на себя ответственность за результат.</p>
+                <button class="cta-button" onclick="scrollToConsultation()">
+                    Получить бесплатную консультацию
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Наши услуги</h2>
+            <p class="section-subtitle">Полный спектр digital-решений для вашего бизнеса</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Разработка сайтов</h3>
+                    <p>Создаем современные, быстрые и удобные веб-сайты. От корпоративных портальных до e-commerce решений. Каждый проект оптимизирован для поисковых систем и мобильных устройств.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Адаптивный дизайн</li>
+                        <li><i class="fas fa-check"></i> SEO-оптимизация</li>
+                        <li><i class="fas fa-check"></i> Высокая производительность</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>Контекстная и таргетированная реклама</h3>
+                    <p>Точное попадание в целевую аудиторию. Управляем рекламными кампаниями в Google, Яндекс, Facebook и Instagram с гарантированным ROI и постоянной оптимизацией.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Стратегическое планирование</li>
+                        <li><i class="fas fa-check"></i> Постоянная оптимизация</li>
+                        <li><i class="fas fa-check"></i> Подробная аналитика</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>SEO продвижение</h3>
+                    <p>Органический трафик — основа успеха. Комплексная оптимизация сайта, создание качественного контента и построение авторитета вашего сайта в поисковых системах.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Ключевые слова анализ</li>
+                        <li><i class="fas fa-check"></i> Техническая оптимизация</li>
+                        <li><i class="fas fa-check"></i> Построение ссылочного профиля</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-paper-plane"></i>
+                    </div>
+                    <h3>Продвижение в Telegram</h3>
+                    <p>Развиваем ваш Telegram-канал в современный маркетинговый инструмент. Стратегия контента, управление сообществом и интеграция с другими каналами продаж.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Стратегия контента</li>
+                        <li><i class="fas fa-check"></i> Анализ аудитории</li>
+                        <li><i class="fas fa-check"></i> Автоматизация процессов</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cases Section -->
+    <section id="cases" class="cases">
+        <div class="container">
+            <h2 class="section-title">Наши кейсы</h2>
+            <p class="section-subtitle">Реальные проекты с реальными результатами</p>
+            
+            <div class="slider-wrapper">
+                <div class="slider" id="casesSlider">
+                    <!-- Slide 1: Web Development -->
+                    <div class="slide">
+                        <div class="case-card" onclick="openCaseModal(0)">
+                            <div class="case-image">
+                                <i class="fas fa-store"></i>
+                            </div>
+                            <div class="case-content">
+                                <span class="case-category">Разработка сайтов</span>
+                                <h3>Online-магазин TechHub</h3>
+                                <p>Создали полнофункциональный e-commerce платформу с интеграцией платежных систем и CRM.</p>
+                                <div class="case-stats">
+                                    <div class="stat">
+                                        <strong>+340%</strong>
+                                        <span>Прирост продаж</span>
+                                    </div>
+                                    <div class="stat">
+                                        <strong>2.5х</strong>
+                                        <span>Рост трафика</span>
+                                    </div>
+                                </div>
+                                <button type="button" class="case-read-more" onclick="openCaseModal(0); event.stopPropagation();">Читать подробнее →</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2: Advertising -->
+                    <div class="slide">
+                        <div class="case-card" onclick="openCaseModal(1)">
+                            <div class="case-image">
+                                <i class="fas fa-chart-bar"></i>
+                            </div>
+                            <div class="case-content">
+                                <span class="case-category">Контекстная реклама</span>
+                                <h3>Компания SmartConsult</h3>
+                                <p>Запустили рекламную кампанию с точной таргетизацией и достигли минимальной стоимости клиента.</p>
+                                <div class="case-stats">
+                                    <div class="stat">
+                                        <strong>-45%</strong>
+                                        <span>CPC снижен</span>
+                                    </div>
+                                    <div class="stat">
+                                        <strong>+180</strong>
+                                        <span>Заявок в месяц</span>
+                                    </div>
+                                </div>
+                                <button type="button" class="case-read-more" onclick="openCaseModal(1); event.stopPropagation();">Читать подробнее →</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3: SEO -->
+                    <div class="slide">
+                        <div class="case-card" onclick="openCaseModal(2)">
+                            <div class="case-image">
+                                <i class="fas fa-search"></i>
+                            </div>
+                            <div class="case-content">
+                                <span class="case-category">SEO продвижение</span>
+                                <h3>Студия интерьера LuxInterior</h3>
+                                <p>Вывели на первые позиции в Яндекс и Google по конкурентным запросам в сфере дизайна интерьера.</p>
+                                <div class="case-stats">
+                                    <div class="stat">
+                                        <strong>15 ТОП</strong>
+                                        <span>Позиций в Google</span>
+                                    </div>
+                                    <div class="stat">
+                                        <strong>+890%</strong>
+                                        <span>Органический трафик</span>
+                                    </div>
+                                </div>
+                                <button type="button" class="case-read-more" onclick="openCaseModal(2); event.stopPropagation();">Читать подробнее →</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 4: Telegram -->
+                    <div class="slide">
+                        <div class="case-card" onclick="openCaseModal(3)">
+                            <div class="case-image">
+                                <i class="fas fa-comments"></i>
+                            </div>
+                            <div class="case-content">
+                                <span class="case-category">Telegram продвижение</span>
+                                <h3>EdTech проект Knowly</h3>
+                                <p>Развили канал с 0 до 50K подписчиков за 8 месяцев с систематизированной стратегией контента.</p>
+                                <div class="case-stats">
+                                    <div class="stat">
+                                        <strong>50K+</strong>
+                                        <span>Подписчиков</span>
+                                    </div>
+                                    <div class="stat">
+                                        <strong>12%</strong>
+                                        <span>Средний engagement</span>
+                                    </div>
+                                </div>
+                                <button type="button" class="case-read-more" onclick="openCaseModal(3); event.stopPropagation();">Читать подробнее →</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 5: Web Development 2 -->
+                    <div class="slide">
+                        <div class="case-card" onclick="openCaseModal(4)">
+                            <div class="case-image">
+                                <i class="fas fa-laptop"></i>
+                            </div>
+                            <div class="case-content">
+                                <span class="case-category">Разработка сайтов</span>
+                                <h3>SaaS платформа CloudDrive</h3>
+                                <p>Разработали облачное хранилище с интеграцией платежей, коллаборацией и API для партнеров.</p>
+                                <div class="case-stats">
+                                    <div class="stat">
+                                        <strong>10K+</strong>
+                                        <span>Активных пользователей</span>
+                                    </div>
+                                    <div class="stat">
+                                        <strong>$50K</strong>
+                                        <span>MRR за 6 месяцев</span>
+                                    </div>
+                                </div>
+                                <button type="button" class="case-read-more" onclick="openCaseModal(4); event.stopPropagation();">Читать подробнее →</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 6: Advertising 2 -->
+                    <div class="slide">
+                        <div class="case-card" onclick="openCaseModal(5)">
+                            <div class="case-image">
+                                <i class="fas fa-bullseye"></i>
+                            </div>
+                            <div class="case-content">
+                                <span class="case-category">Контекстная реклама</span>
+                                <h3>Beauty бренд GlowUp</h3>
+                                <p>Масштабировали рекламную кампанию в Instagram и Facebook с 3% CPA до 1.5% за 3 месяца.</p>
+                                <div class="case-stats">
+                                    <div class="stat">
+                                        <strong>-50%</strong>
+                                        <span>CPA снижена</span>
+                                    </div>
+                                    <div class="stat">
+                                        <strong>3x</strong>
+                                        <span>ROAS увеличен</span>
+                                    </div>
+                                </div>
+                                <button type="button" class="case-read-more" onclick="openCaseModal(5); event.stopPropagation();">Читать подробнее →</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 7: SEO 2 -->
+                    <div class="slide">
+                        <div class="case-card" onclick="openCaseModal(6)">
+                            <div class="case-image">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="case-content">
+                                <span class="case-category">SEO продвижение</span>
+                                <h3>Юридическое агентство LegalPro</h3>
+                                <p>Вывели в топ по 50+ коммерческим запросам в области корпоративного права за 10 месяцев.</p>
+                                <div class="case-stats">
+                                    <div class="stat">
+                                        <strong>50+</strong>
+                                        <span>ТОП-10 позиций</span>
+                                    </div>
+                                    <div class="stat">
+                                        <strong>+1200%</strong>
+                                        <span>Лидов из поиска</span>
+                                    </div>
+                                </div>
+                                <button type="button" class="case-read-more" onclick="openCaseModal(6); event.stopPropagation();">Читать подробнее →</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 8: Telegram 2 -->
+                    <div class="slide">
+                        <div class="case-card" onclick="openCaseModal(7)">
+                            <div class="case-image">
+                                <i class="fas fa-paper-plane"></i>
+                            </div>
+                            <div class="case-content">
+                                <span class="case-category">Telegram продвижение</span>
+                                <h3>Финтех проект MoneyFlow</h3>
+                                <p>Построили сообщество инвесторов в Telegram с 0 до 35K и заработали $200K на платных подписках.</p>
+                                <div class="case-stats">
+                                    <div class="stat">
+                                        <strong>35K+</strong>
+                                        <span>Сообщество</span>
+                                    </div>
+                                    <div class="stat">
+                                        <strong>$200K</strong>
+                                        <span>Доход за год</span>
+                                    </div>
+                                </div>
+                                <button type="button" class="case-read-more" onclick="openCaseModal(7); event.stopPropagation();">Читать подробнее →</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="slider-btn prev" onclick="prevSlide()">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="slider-btn next" onclick="nextSlide()">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+
+            <div class="slider-dots">
+                <button class="dot active" onclick="goToSlide(0)"></button>
+                <button class="dot" onclick="goToSlide(1)"></button>
+                <button class="dot" onclick="goToSlide(2)"></button>
+                <button class="dot" onclick="goToSlide(3)"></button>
+                <button class="dot" onclick="goToSlide(4)"></button>
+                <button class="dot" onclick="goToSlide(5)"></button>
+                <button class="dot" onclick="goToSlide(6)"></button>
+                <button class="dot" onclick="goToSlide(7)"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Modal -->
+    <div id="caseModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeCaseModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <!-- Icon is set dynamically by JavaScript -->
+                </div>
+                <div class="modal-text">
+                    <span class="case-category">Категория</span>
+                    <h2 id="modalTitle">Название проекта</h2>
+                    <p id="modalDescription">Описание проекта</p>
+                    
+                    <div class="modal-details">
+                        <div class="detail-item">
+                            <h4>Задача</h4>
+                            <p id="modalTask">Описание задачи</p>
+                        </div>
+                        <div class="detail-item">
+                            <h4>Решение</h4>
+                            <p id="modalSolution">Описание решения</p>
+                        </div>
+                        <div class="detail-item">
+                            <h4>Технологии</h4>
+                            <p id="modalTech">Список технологий</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-stats">
+                        <div class="stat">
+                            <strong id="stat1Strong">+340%</strong>
+                            <span id="stat1Text">Результат 1</span>
+                        </div>
+                        <div class="stat">
+                            <strong id="stat2Strong">2.5х</strong>
+                            <span id="stat2Text">Результат 2</span>
+                        </div>
+                        <div class="stat">
+                            <strong id="stat3Strong">8 месяцев</strong>
+                            <span id="stat3Text">Длительность</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Stages Section -->
+    <section id="stages" class="stages">
+        <div class="container">
+            <h2 class="section-title">Этапы работы</h2>
+            <p class="section-subtitle">Прозрачный процесс от идеи до результата</p>
+            
+            <div class="stages-grid">
+                <div class="stage-card">
+                    <div class="stage-number">01</div>
+                    <h3>Анализ и стратегия</h3>
+                    <p>Глубокое изучение вашего бизнеса, конкурентов и целевой аудитории. Разрабатываем стратегию, которая гарантирует результат. Предоставим вам проработанную презентацию стратегии и доработаем её с учётом ваших пожеланий, чтобы прийти к идеальному конечному результату.</p>
+                    <!-- list removed per design: compact square cards -->
+                </div>
+
+                <div class="stage-card">
+                    <div class="stage-number">02</div>
+                    <h3>Прототипирование и дизайн</h3>
+                    <p>Создаём детальные макеты и интерактивные прототипы, показывающие ключевые сценарии пользователя. Проводим тестирование концепций и оптимизируем интерфейс, чтобы обеспечить понятный и эффектный пользовательский путь, соответствующий вашему бренду.</p>
+                    <!-- list removed per design: compact square cards -->
+                </div>
+
+                <div class="stage-card">
+                    <div class="stage-number">03</div>
+                    <h3>Разработка и внедрение</h3>
+                    <p>Реализуем проект на современных, проверенных решениях с упором на надёжность и масштабируемость. Интегрируем внешние сервисы, проводим комплексное тестирование и сопровождаем развёртывание для бесшовного перехода в продакшен.</p>
+                    <!-- list removed per design: compact square cards -->
+                </div>
+
+                <div class="stage-card">
+                    <div class="stage-number">04</div>
+                    <h3>Поддержка и оптимизация</h3>
+                    <p>Обеспечиваем долгосрочную поддержку и постоянную оптимизацию: мониторинг, обновления безопасности, аналитика и регулярные улучшения производительности. Предлагаем гибкие модели поддержки — от почасовой помощи до SLA и подписки.</p>
+                    <!-- list removed per design: compact square cards -->
+                </div>
+            </div>
+
+            <!-- horizontal timeline removed — only stage cards remain -->
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2 class="section-title">Прозрачные цены</h2>
+            <p class="section-subtitle">Выберите тариф, который подходит вашему бизнесу</p>
+            
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3 class="price-title">Стартап</h3>
+                    <div class="price">
+                        <span class="currency">₽</span>
+                        <span class="amount">49,900</span>
+                    </div>
+                    <p class="price-description">Идеально для новых проектов и малого бизнеса</p>
+                    <ul class="price-features">
+                        <li><i class="fas fa-check"></i> Разработка сайта (до 10 страниц)</li>
+                        <li><i class="fas fa-check"></i> Мобильная оптимизация</li>
+                        <li><i class="fas fa-check"></i> SEO базис</li>
+                        <li><i class="fas fa-check"></i> Поддержка 5 часов/месяц</li>
+                        <li><i class="fas fa-check"></i> Аналитику Google</li>
+                        <li><span class="unavailable"><i class="fas fa-times"></i> CRM интеграция</span></li>
+                    </ul>
+                    <button type="button" class="pricing-btn pricing-cta">Связаться</button>
+                    
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="badge">Популярный</div>
+                    <h3 class="price-title">Профессионал</h3>
+                    <div class="price">
+                        <span class="currency">₽</span>
+                        <span class="amount">99,900</span>
+                    </div>
+                    <p class="price-description">Для растущих компаний со сложными требованиями</p>
+                    <ul class="price-features">
+                        <li><i class="fas fa-check"></i> Комплексная разработка</li>
+                        <li><i class="fas fa-check"></i> CRM + E-commerce</li>
+                        <li><i class="fas fa-check"></i> SEO + Реклама</li>
+                        <li><i class="fas fa-check"></i> Поддержка 20 часов/месяц</li>
+                        <li><i class="fas fa-check"></i> A/B тестирование</li>
+                        <li><i class="fas fa-check"></i> Аналитика и отчеты</li>
+                    </ul>
+                    <button type="button" class="pricing-btn pricing-cta">Связаться</button>
+                    
+                </div>
+
+                <div class="pricing-card">
+                    <h3 class="price-title">Премиум</h3>
+                    <div class="price">
+                        <span class="currency">₽</span>
+                        <span class="amount">199,900</span>
+                    </div>
+                    <p class="price-description">Полный контроль и максимум возможностей</p>
+                    <ul class="price-features">
+                        <li><i class="fas fa-check"></i> Сложные системы и порталы</li>
+                        <li><i class="fas fa-check"></i> Искусственный интеллект</li>
+                        <li><i class="fas fa-check"></i> Полная маркетинговая поддержка</li>
+                        <li><i class="fas fa-check"></i> Поддержка 40 часов/месяц</li>
+                        <li><i class="fas fa-check"></i> Выделенная команда</li>
+                        <li><i class="fas fa-check"></i> Приоритет в разработке</li>
+                    </ul>
+                    <button type="button" class="pricing-btn pricing-cta">Связаться</button>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Consultation Section -->
+    <section id="contacts" class="consultation">
+        <div class="container">
+            <div class="consultation-wrapper">
+                <div class="consultation-content">
+                    <h2 class="section-title">Готовы начать?</h2>
+                    <p class="consultation-text">Получите персональную консультацию от нашего экспертов. Обсудим вашу идею, определим стратегию и сроки реализации.</p>
+                    <div class="consultation-contacts">
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <p>Позвоните нам</p>
+                                <a href="tel:+79999999999">+7 (999) 999-99-99</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <p>Напишите письмо</p>
+                                <a href="mailto:hello@luxdev.ru">hello@luxdev.ru</a>
+                            </div>
+                        </div>
+                        <div class="social-links">
+                            <a href="#" title="Instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" title="Telegram" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="consultation-form" id="consultationForm">
+                    <h3>Бесплатная консультация</h3>
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Ваше имя" required>
+                        <input type="email" name="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" name="phone" placeholder="Телефон" required>
+                    </div>
+                    <div class="form-group form-group-full">
+                        <textarea name="message" placeholder="Расскажите о вашем проекте" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="cta-button">Отправить заявку</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <div class="logo-icon">LX</div>
+                        <span class="logo-text">LuxDev</span>
+                    </div>
+                    <p>Цифровые решения для современного бизнеса</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="#home">Главная</a></li>
+                        <li><a href="#services">Услуги</a></li>
+                        <li><a href="#cases">Кейсы</a></li>
+                        <li><a href="#pricing">Цены</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <div class="footer-contacts">
+                        <a href="tel:+79999999999">
+                            <i class="fas fa-phone"></i> +7 (999) 999-99-99
+                        </a>
+                        <a href="mailto:hello@luxdev.ru">
+                            <i class="fas fa-envelope"></i> hello@luxdev.ru
+                        </a>
+                    </div>
+                </div>
+                
+                
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 LuxDev. Все права защищены.</p>
+                <div class="footer-links">
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Условия использования</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
